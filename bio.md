@@ -1,5 +1,5 @@
 # All About Me!
 
-sample text
+I'm a big fan of cars
 
-sample text
+My favorite hobby is leatherworking
